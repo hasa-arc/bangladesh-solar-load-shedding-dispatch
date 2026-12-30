@@ -1,4 +1,4 @@
-# bangladesh-solar-load-shedding-dispatch
+# Bangladesh Solar Load Shedding Dispatch
 
 ![Lab HasArc](https://img.shields.io/badge/Lab-HasArc-7C3AED)
 ![IEEE ETFG 2027](https://img.shields.io/badge/IEEE%20ETFG-2027-1D4ED8)
