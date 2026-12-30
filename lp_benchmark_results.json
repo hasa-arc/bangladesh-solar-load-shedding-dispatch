@@ -1,0 +1,32 @@
+[
+  {
+    "fleet": 576,
+    "lp_reduction": 28.14,
+    "lp_residual_gwh": 3616.941
+  },
+  {
+    "fleet": 1000,
+    "lp_reduction": 40.31,
+    "lp_residual_gwh": 3004.193
+  },
+  {
+    "fleet": 2000,
+    "lp_reduction": 58.56,
+    "lp_residual_gwh": 2085.677
+  },
+  {
+    "fleet": 3000,
+    "lp_reduction": 67.84,
+    "lp_residual_gwh": 1618.714
+  },
+  {
+    "fleet": 4000,
+    "lp_reduction": 72.48,
+    "lp_residual_gwh": 1385.366
+  },
+  {
+    "fleet": 5500,
+    "lp_reduction": 75.77,
+    "lp_residual_gwh": 1219.399
+  }
+]

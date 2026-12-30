@@ -1,0 +1,140 @@
+{
+  "576": {
+    "A1": 17.54,
+    "A2": 24.94,
+    "A3": 19.66,
+    "A4": 25.74,
+    "residual": 3737.6,
+    "A2_scaled": 21.91,
+    "A4_scaled": 23.18,
+    "info": {
+      "E3W": {
+        "commit_gwh": 155.988,
+        "benefit_gwh": 75.524
+      },
+      "Cooling": {
+        "commit_gwh": 66.905,
+        "benefit_gwh": 27.184
+      },
+      "Irrigation": {
+        "commit_gwh": 10.836,
+        "benefit_gwh": 4.028
+      }
+    }
+  },
+  "1000": {
+    "A1": 24.89,
+    "A2": 35.21,
+    "A3": 29.23,
+    "A4": 36.82,
+    "residual": 3180.3,
+    "A2_scaled": 32.06,
+    "A4_scaled": 34.59,
+    "info": {
+      "E3W": {
+        "commit_gwh": 221.999,
+        "benefit_gwh": 123.83
+      },
+      "Cooling": {
+        "commit_gwh": 184.968,
+        "benefit_gwh": 86.413
+      },
+      "Irrigation": {
+        "commit_gwh": 18.543,
+        "benefit_gwh": 8.656
+      }
+    }
+  },
+  "2000": {
+    "A1": 34.95,
+    "A2": 49.43,
+    "A3": 42.46,
+    "A4": 52.8,
+    "residual": 2375.979,
+    "A2_scaled": 47.52,
+    "A4_scaled": 51.39,
+    "info": {
+      "E3W": {
+        "commit_gwh": 308.046,
+        "benefit_gwh": 190.84
+      },
+      "Cooling": {
+        "commit_gwh": 401.091,
+        "benefit_gwh": 179.613
+      },
+      "Irrigation": {
+        "commit_gwh": 14.275,
+        "benefit_gwh": 7.654
+      }
+    }
+  },
+  "3000": {
+    "A1": 40.13,
+    "A2": 56.8,
+    "A3": 49.02,
+    "A4": 61.35,
+    "residual": 1945.163,
+    "A2_scaled": 56.8,
+    "A4_scaled": 61.35,
+    "info": {
+      "E3W": {
+        "commit_gwh": 339.585,
+        "benefit_gwh": 217.473
+      },
+      "Cooling": {
+        "commit_gwh": 484.057,
+        "benefit_gwh": 221.678
+      },
+      "Irrigation": {
+        "commit_gwh": 14.418,
+        "benefit_gwh": 8.329
+      }
+    }
+  },
+  "4000": {
+    "A1": 43.09,
+    "A2": 60.69,
+    "A3": 52.69,
+    "A4": 66.11,
+    "residual": 1705.882,
+    "A2_scaled": 63.03,
+    "A4_scaled": 67.76,
+    "info": {
+      "E3W": {
+        "commit_gwh": 356.445,
+        "benefit_gwh": 231.457
+      },
+      "Cooling": {
+        "commit_gwh": 523.622,
+        "benefit_gwh": 243.73
+      },
+      "Irrigation": {
+        "commit_gwh": 14.102,
+        "benefit_gwh": 8.453
+      }
+    }
+  },
+  "5500": {
+    "A1": 45.53,
+    "A2": 63.5,
+    "A3": 55.54,
+    "A4": 69.41,
+    "residual": 1539.558,
+    "A2_scaled": 68.74,
+    "A4_scaled": 73.34,
+    "info": {
+      "E3W": {
+        "commit_gwh": 365.406,
+        "benefit_gwh": 238.632
+      },
+      "Cooling": {
+        "commit_gwh": 543.348,
+        "benefit_gwh": 256.847
+      },
+      "Irrigation": {
+        "commit_gwh": 13.424,
+        "benefit_gwh": 8.275
+      }
+    }
+  }
+}

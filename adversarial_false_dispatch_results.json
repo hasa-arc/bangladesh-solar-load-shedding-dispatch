@@ -1,0 +1,50 @@
+[
+  {
+    "fleet": 3000,
+    "frac": 0,
+    "A4": 61.37,
+    "residual_gwh": 1944.173
+  },
+  {
+    "fleet": 3000,
+    "frac": 0.25,
+    "A4": 58.84,
+    "residual_gwh": 2071.67
+  },
+  {
+    "fleet": 3000,
+    "frac": 0.5,
+    "A4": 56.2,
+    "residual_gwh": 2204.435
+  },
+  {
+    "fleet": 3000,
+    "frac": 1.0,
+    "A4": 50.18,
+    "residual_gwh": 2507.75
+  },
+  {
+    "fleet": 5500,
+    "frac": 0,
+    "A4": 69.41,
+    "residual_gwh": 1539.517
+  },
+  {
+    "fleet": 5500,
+    "frac": 0.25,
+    "A4": 66.35,
+    "residual_gwh": 1693.557
+  },
+  {
+    "fleet": 5500,
+    "frac": 0.5,
+    "A4": 63.15,
+    "residual_gwh": 1854.891
+  },
+  {
+    "fleet": 5500,
+    "frac": 1.0,
+    "A4": 56.04,
+    "residual_gwh": 2212.903
+  }
+]
