@@ -1,14 +1,13 @@
 # bangladesh-solar-load-shedding-dispatch
 
 ![Lab HasArc](https://img.shields.io/badge/Lab-HasArc-7C3AED)
-![Kidney AI system](https://img.shields.io/badge/Kidney%20AI-system-1D4ED8)
-![KidneyEdge](https://img.shields.io/badge/KidneyEdge-offline%20triage-0F766E)
-![Gate](https://img.shields.io/badge/AuditKit-4--pillar%20gate-16A34A)
+![IEEE ETFG 2027](https://img.shields.io/badge/IEEE%20ETFG-2027-1D4ED8)
+![Rooftop solar](https://img.shields.io/badge/rooftop-solar-F59E0B)
+![Coordinated dispatch](https://img.shields.io/badge/coordinated-dispatch-0F766E)
+![Causal scheduling](https://img.shields.io/badge/causal-scheduling-16A34A)
 [![License: MIT](https://img.shields.io/badge/License-MIT-EAB308)](https://opensource.org/licenses/MIT)
-![Status](https://img.shields.io/badge/status-academic%20prototype-F59E0B)
-![Offline](https://img.shields.io/badge/inference-offline%20CPU-0284C7)
-![Triage](https://img.shields.io/badge/use-triage%20aid%2C%20not%20diagnosis-DC2626)
-![Stdlib HTTP](https://img.shields.io/badge/Stdlib-HTTP-009688)
+![Status](https://img.shields.io/badge/status-simulation%20study-0284C7)
+![Python](https://img.shields.io/badge/Python-3.10%2B-009688)
 
 Coordinated rooftop solar, flexible demand and storage dispatch against Bangladesh recorded unserved demand.
 
