@@ -1,5 +1,15 @@
 # bangladesh-solar-load-shedding-dispatch
 
+![Lab HasArc](https://img.shields.io/badge/Lab-HasArc-7C3AED)
+![Kidney AI system](https://img.shields.io/badge/Kidney%20AI-system-1D4ED8)
+![KidneyEdge](https://img.shields.io/badge/KidneyEdge-offline%20triage-0F766E)
+![Gate](https://img.shields.io/badge/AuditKit-4--pillar%20gate-16A34A)
+[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308)](https://opensource.org/licenses/MIT)
+![Status](https://img.shields.io/badge/status-academic%20prototype-F59E0B)
+![Offline](https://img.shields.io/badge/inference-offline%20CPU-0284C7)
+![Triage](https://img.shields.io/badge/use-triage%20aid%2C%20not%20diagnosis-DC2626)
+![Stdlib HTTP](https://img.shields.io/badge/Stdlib-HTTP-009688)
+
 Coordinated rooftop solar, flexible demand and storage dispatch against Bangladesh recorded unserved demand.
 
 Code and result files for the IEEE ETFG 2027 manuscript:
