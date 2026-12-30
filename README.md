@@ -1,15 +1,31 @@
-# Bangladesh Solar Load Shedding Dispatch
+<p align="center">
+  <img src="banner.webp" alt="Bangladesh Solar Load-Shedding Dispatch" width="100%">
+</p>
 
-![Lab HasArc](https://img.shields.io/badge/Lab-HasArc-7C3AED)
-![IEEE ETFG 2027](https://img.shields.io/badge/IEEE%20ETFG-2027-1D4ED8)
-![Rooftop solar](https://img.shields.io/badge/rooftop-solar-F59E0B)
-![Coordinated dispatch](https://img.shields.io/badge/coordinated-dispatch-0F766E)
-![Causal scheduling](https://img.shields.io/badge/causal-scheduling-16A34A)
-[![License: MIT](https://img.shields.io/badge/License-MIT-EAB308)](https://opensource.org/licenses/MIT)
-![Status](https://img.shields.io/badge/status-simulation%20study-0284C7)
-![Python](https://img.shields.io/badge/Python-3.10%2B-009688)
+<p align="center">
+  <img src="https://img.shields.io/badge/Lab-HasArc-7C3AED" alt="Lab HasArc">
+  <img src="https://img.shields.io/badge/IEEE%20ETFG-2027-1D4ED8" alt="IEEE ETFG 2027">
+  <img src="https://img.shields.io/badge/rooftop-solar-F59E0B" alt="Rooftop solar">
+  <img src="https://img.shields.io/badge/coordinated-dispatch-0F766E" alt="Coordinated dispatch">
+  <img src="https://img.shields.io/badge/causal-scheduling-16A34A" alt="Causal scheduling">
+  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-EAB308" alt="License MIT"></a>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-009688" alt="Python">
+</p>
 
-Coordinated rooftop solar, flexible demand and storage dispatch against Bangladesh recorded unserved demand.
+**Bangladesh Solar Load-Shedding Dispatch** is a simulation study of coordinated rooftop solar, flexible demand and storage dispatch against Bangladesh recorded unserved demand. It separates the electricity shortfall into capacity-to-peak-generation gap, system losses and unserved demand, then tests how much unserved demand smart management can cover by month and hour — and what residual, burden and cyber stress remain.
+
+## ✨ Highlight features
+
+- **Drain decomposition first** — capacity gap (MW), system losses (%) and unserved demand (GWh) kept in separate units, never summed.
+- **Chronological six-city solar** — NASA POWER hourly irradiance, 2023–2025, matched by timestamp, not a mean profile.
+- **Causal-commit dispatch** — flexible load planned from trailing 30-day expectation, committed at solar hours, forecast error wasted honestly.
+- **Residual, not just percentage** — June and late-night residual wall reported beside every reduction claim.
+- **Guardrail burden** — eligible flexible caps beside technical caps; exclusion visible, not hidden.
+- **Cyber stress** — fleet offline, adversarial false dispatch as peak-load injection, coordinated-trip sudden loss.
+- **LP optimality bound** — clairvoyant linear-programming benchmark beside the causal heuristic.
+- **Reproducible** — cleaned 25,174-row hourly series, code and result JSON files in this repository.
+
+## Coordinated rooftop solar, flexible demand and storage dispatch against Bangladesh recorded unserved demand.
 
 Code and result files for the IEEE ETFG 2027 manuscript:
 
